@@ -47,11 +47,11 @@ Clash Verge 是一款基于 Tauri 框架开发的开源桌面客户端，支持 
 
 将复制的服务商提供的节点订阅地址直接粘贴到软件中，点击软件主界面的配置，直接在配置文件链接框中粘贴，然后点击导入即可，如下图所示：
 
-![alt](url)
+![Clash Verge 导入节点订阅地址](https://github.com/user-attachments/assets/6f84d255-47b2-4ce0-89b0-bb4a0b3e02ca)
 
 导入成功之后，界面右上角会提示 Successfully import profile. 即代表导入节点订阅地址成功，同时在配置文件链接框下面会有一个节点列表，如下图所示：
 
-![alt](url)
+![Clash Verge 导入节点订阅地址成功提示](https://github.com/user-attachments/assets/464766cb-1b44-47d4-979d-c1802f3a98a6)
 
 自此，就成功添加了一个配置文件，接下来就可以选择合适的代理节点来进项代理上网访问。
 
@@ -68,13 +68,13 @@ Clash Verge 是一款基于 Tauri 框架开发的开源桌面客户端，支持 
 
 然后在展开的节点组之中任意单击鼠标左键选择一个节点即可，如下图所示：
 
-![alt](url)
+![Clash Verge 选择代理节点](https://github.com/user-attachments/assets/04a8640d-a17e-424c-96cb-6b7196ddb57e)
 
 ### 开启代理
 
 在选择完节点之后，就可以开启系统代理来进行科学上网了，点击软件主界面左侧的 设置 选项卡，在系统设置处找到 系统代理 选项并开启开关即可，开启状态下按钮状态为紫色，如下图所示为开启状态。
 
-![alt](url)
+![Clash Verge 开启系统代理](https://github.com/user-attachments/assets/0b21b9c9-ab5a-4d6e-a074-5e839ce9046c)
 
 开启系统代理后，打开浏览器，先打开一个无痕窗口（排除插件干扰）访问一下 Google 看能否正常访问。如果 Google 访问正常那说明代理配置没问题，至此就可以开始正式使用代理来进行上网了。
 

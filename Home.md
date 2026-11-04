@@ -1,4 +1,4 @@
-# Clash for Windows 停了以后，迁 Clash Verge Rev
+# Clash for Windows 之后，Clash Verge Rev 怎么选
 
 **Clash for Windows** 停更不是传闻，是既成事实。安装包还在网上飞，不代表它还能安全地当主力：驱动/核心跟不上、新协议导入失败、遇到系统更新更容易蓝屏或卡住代理。
 
@@ -19,11 +19,11 @@ Mac 用户若来自 [[ClashX|ClashX]]，优先试 [[ClashX-Meta|ClashX Meta]]；
 
 - 旧 CFW 的订阅 URL（在 Profiles 里，未必写在桌面便签上）。  
 - 你手工改过的规则 / 绕过列表——新客户端里用「覆写」或订阅外规则重新加一遍。  
-- 端口习惯（7890 等）：换壳后若浏览器插件还写死旧端口，会表现为「客户端绿灯、网页不通」。
+- 端口习惯（7890 等）：换客户端后若浏览器插件还写死旧端口，会表现为「客户端绿灯、网页不通」。
 
 具体点击路径见：[[Clash-for-Windows|Clash for Windows]]（备份说明）和 [[Clash-Verge-Rev|Clash Verge Rev]]（新环境）。
 
-## 迁完再考虑的其它壳
+## 迁完再考虑的其它客户端
 
 不是必装：[[Bettbox|Bettbox]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Sparkle|Sparkle]] · [[Clash-Mi|Clash Mi]] · [[Karing|Karing]] · [[ClashX-Meta|ClashX Meta]] · [[Surfboard|Surfboard]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]] · [[V2rayU|V2rayU]]
 
@@ -34,7 +34,7 @@ Mac 用户若来自 [[ClashX|ClashX]]，优先试 [[ClashX-Meta|ClashX Meta]]；
 3. 浏览器不装插件也能上网（先靠系统代理）；再按需开 TUN。  
 4. 国内站点没有被莫名代理——规则模式应直连国内，异常再查 DNS / 假墙规则。
 
-若验收失败，优先回 [[Clash-Verge-Rev]] 页看日志位置，而不是立刻再下一个壳。
+若验收失败，优先回 [[Clash-Verge-Rev]] 页看日志位置，而不是立刻再下一个客户端。
 
 ## 订阅可以先从这些瞅瞅
 

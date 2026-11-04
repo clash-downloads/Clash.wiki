@@ -1,4 +1,4 @@
-# Clash for Windows 停了以后
+# Clash for Windows 停了以后，迁 Clash Verge Rev
 
 **Clash for Windows** 停更不是传闻，是既成事实。安装包还在网上飞，不代表它还能安全地当主力：驱动/核心跟不上、新协议导入失败、遇到系统更新更容易蓝屏或卡住代理。
 
